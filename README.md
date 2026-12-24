@@ -7,7 +7,7 @@
 An independent, no-accounts catalog of gaming gear with a short, plain verdict on every product.
 Static site. No backend. No dependencies.
 
-[**Live site**](https://tech-it-more-gaming-catalog.pages.dev) · [How we choose](https://tech-it-more-gaming-catalog.pages.dev/how-we-choose/) · [Report a bug](../../issues/new?template=bug_report.md) · [Suggest a product](../../issues/new?template=feature_request.md)
+[**Live site**](https://tech-it-more.pages.dev) · [How we choose](https://tech-it-more.pages.dev/how-we-choose/) · [Report a bug](../../issues/new?template=bug_report.md) · [Suggest a product](../../issues/new?template=feature_request.md)
 
 </div>
 
